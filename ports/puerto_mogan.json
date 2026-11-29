@@ -1,7 +1,7 @@
 {
   "port_id": "puerto_mogan",
   "name": "Puerto de Mogán",
-  "last_updated": "2026-11-29T16:30:42Z",
+  "last_updated": "2026-11-29T16:40:44Z",
   "cameras": [
     {
       "id": "darsena",
@@ -24,7 +24,7 @@
       "writable": false
     },
     "wind_speed": {
-      "value": 13.896,
+      "value": 16.596,
       "unit": "km/h",
       "icon": "mdi:weather-windy",
       "writable": false
@@ -36,7 +36,7 @@
       "writable": false
     },
     "wind_gust": {
-      "value": 19.656,
+      "value": 23.58,
       "unit": "km/h",
       "icon": "mdi:weather-windy-variant",
       "writable": false
