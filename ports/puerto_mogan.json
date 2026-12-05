@@ -1,7 +1,7 @@
 {
   "port_id": "puerto_mogan",
   "name": "Puerto de Mogán",
-  "last_updated": "2026-12-05T06:29:12Z",
+  "last_updated": "2026-12-05T06:39:14Z",
   "cameras": [
     {
       "id": "darsena",
@@ -18,37 +18,37 @@
       "writable": false
     },
     "humidity": {
-      "value": 73.0,
+      "value": 71.0,
       "unit": "%",
       "icon": "mdi:water-percent",
       "writable": false
     },
     "wind_speed": {
-      "value": 4.428,
+      "value": 4.284,
       "unit": "km/h",
       "icon": "mdi:weather-windy",
       "writable": false
     },
     "wind_direction": {
-      "value": 31.0,
+      "value": 71.0,
       "unit": "°",
       "icon": "mdi:compass",
       "writable": false
     },
     "wind_gust": {
-      "value": 9.216,
+      "value": 9.072,
       "unit": "km/h",
       "icon": "mdi:weather-windy-variant",
       "writable": false
     },
     "atmospheric_pressure": {
-      "value": 1024.0,
+      "value": 1025.0,
       "unit": "hPa",
       "icon": "mdi:gauge",
       "writable": false
     },
     "visibility": {
-      "value": 3634.0,
+      "value": 6895.0,
       "unit": "km",
       "icon": "mdi:eye",
       "writable": false
