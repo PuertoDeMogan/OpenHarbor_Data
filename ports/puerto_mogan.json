@@ -1,7 +1,7 @@
 {
   "port_id": "puerto_mogan",
   "name": "Puerto de Mogán",
-  "last_updated": "2026-12-17T21:41:04Z",
+  "last_updated": "2026-12-17T22:11:06Z",
   "cameras": [
     {
       "id": "darsena",
@@ -12,7 +12,7 @@
   ],
   "sensors": {
     "air_temperature": {
-      "value": 22.54,
+      "value": 21.98,
       "unit": "°C",
       "icon": "mdi:thermometer",
       "writable": false
