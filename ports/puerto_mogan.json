@@ -1,7 +1,7 @@
 {
   "port_id": "puerto_mogan",
   "name": "Puerto de Mogán",
-  "last_updated": "2026-12-23T03:51:12Z",
+  "last_updated": "2026-12-23T04:41:14Z",
   "cameras": [
     {
       "id": "darsena",
@@ -48,7 +48,7 @@
       "writable": false
     },
     "visibility": {
-      "value": 5994.0,
+      "value": 6130.0,
       "unit": "km",
       "icon": "mdi:eye",
       "writable": false
