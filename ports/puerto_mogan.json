@@ -1,7 +1,7 @@
 {
   "port_id": "puerto_mogan",
   "name": "Puerto de Mogán",
-  "last_updated": "2026-12-26T19:00:05Z",
+  "last_updated": "2026-12-26T19:10:08Z",
   "cameras": [
     {
       "id": "darsena",
@@ -18,7 +18,7 @@
       "writable": false
     },
     "humidity": {
-      "value": 28.0,
+      "value": 26.0,
       "unit": "%",
       "icon": "mdi:water-percent",
       "writable": false
